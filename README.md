@@ -1,6 +1,6 @@
 # Burhanettin Nacar
 
-Software Engineering Manager with 12+ years in enterprise applications, distributed systems and scalable backend solutions.
+Software Engineering Manager focused on enterprise applications, distributed systems and scalable backend solutions.
 
 **[bnacar.dev](https://bnacar.dev)** · [LinkedIn](https://www.linkedin.com/in/burhanettin-nacar) · [Medium](https://medium.com/@bnacar) · [X](https://x.com/uppnrise)
 
